@@ -1,9 +1,9 @@
 **INSTALL PHPUNIT**
 
 curl https://phar.phpunit.de/phpunit.phar -o phpunit.phar
-/n
+
 chmod +x phpunit.phar
-/n
+
 mv phpunit.phar /usr/local/bin/phpunit
 
 
